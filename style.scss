@@ -1,0 +1,15 @@
+@import "./assets/partial/colors";
+@import "./assets/partial/reset";
+@import "./assets/partial/spacing";
+@import "./assets/partial/fonts";
+@import "./assets/partial/mixins";
+@import "./assets/partial/buttons";
+@import "./assets/partial/animations";
+
+#topbar {
+  @include bg($violet);
+}
+
+#logo {
+  @include title-big;
+}

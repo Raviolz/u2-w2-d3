@@ -1,0 +1,33 @@
+$padding: (
+  sm: 0,
+  normal: 0.5em,
+  md: 1em,
+  lg: 1.5em,
+  xl: 2em,
+  xxl: 3em,
+);
+//padding tutto
+
+@each $key, $value in $padding {
+  .p-#{$key} {
+    padding: $value;
+  }
+}
+
+// asse verticale
+
+@each $key, $value in $padding {
+  .py-#{$key} {
+    padding-block-start: $value; //
+    padding-block-end: $value; //
+  }
+}
+
+//asse orizzonale
+
+@each $key, $value in $padding {
+  .px-#{$key} {
+    padding-inline-start: $value; //
+    padding-inline-end: $value; //
+  }
+}
